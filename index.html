@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 Poker Domain Update</title>
+    <style>
+        body {
+            margin: 0 auto;
+            padding: 0;
+            font-family: "Microsoft YaHei", sans-serif;
+            background: url(./images/bg.png) no-repeat center top;
+            /* background-size: cover; */
+            /* background-attachment: fixed; */
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+            width: 100%;
+            max-width: 650px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            padding: 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        /* Section 1: LOGO */
+        .logo-section img {
+            width: 100%;
+            height: auto;
+            margin-top: -20px;
+        }
+
+        /* Section 2: Header Image & Scroll */
+        .text1-img {
+            width: 90%;
+            max-width: 400px;
+            margin: -160px auto 10px;
+            display: block;
+        }
+
+        .scroll-container {
+            background: url('./images/card1bg.png') no-repeat center;
+            background-size: 100% 100%;
+            padding: 40px 60px; /* Adjust padding to fit text inside the scroll */
+            margin-bottom: 20px;
+        }
+
+        .scroll-links a {
+            display: block;
+            color: #0277bd;
+            font-weight: bold;
+            font-size: 1.4rem;
+            text-decoration: none;
+            margin: 5px 0;
+        }
+
+        /* Section 3: Welcome Title Image */
+        .text2-img {
+            width: 95%;
+            margin: 20px auto;
+            display: block;
+        }
+
+        /* Subsections: Cards */
+        .card-bg {
+            position: relative;
+            width: 100%;
+            margin-bottom: 25px;
+            padding-top: 100px; /* Space for the roof/header part of the image */
+            padding-bottom: 50px;
+            background-repeat: no-repeat;
+            background-position: center top;
+            background-size: 80% auto;
+        }
+
+        /* Subsection 1 Background */
+        .card-web {
+            background-image: url('./images/card2bg.png');
+        }
+
+        /* Subsection 2 Background */
+        .card-nav {
+            background-image: url('./images/card3bg.png');
+            padding-bottom: 20%;
+        }
+
+        .card-nav .card-content {
+            padding-top: 12%;
+        }
+
+        .card-web .card-content {
+            padding-top: 7%;
+            padding-bottom: 5%;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card-content a {
+            text-decoration: none;
+            color: #00838f;
+            font-weight: bold;
+            font-size: 1.3rem;
+            transition: transform 0.2s;
+        }
+
+        .card-content a:hover {
+            transform: scale(1.1);
+            color: #d32f2f;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 649px) {
+            .scroll-container { padding: 30px 45px; }
+            .scroll-links a { font-size: 1.1rem; }
+            .card-content a { font-size: 1.1rem; line-height: 1; }
+            .card-bg { padding-top: 80px; }
+            .card-bg {
+                background-size: 100% auto;
+            }
+            .card-nav .card-content {
+                padding-top: 16%;
+                padding-bottom: 12%;
+            }
+        }
+
+
+        /* Floater Container */
+        .floater-wrapper {
+            position: fixed;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px; /* Space between X and the main button */
+        }
+
+        /* Close Button (X) */
+        .close-floater {
+            width: 25px;
+            height: 25px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .close-floater:hover {
+            transform: scale(1.1);
+        }
+
+        /* Main Call Center Button */
+        .call-center-btn {
+            width: 60px; /* Responsive base width */
+            height: auto;
+            cursor: pointer;
+            display: block;
+            transition: filter 0.3s;
+        }
+
+        .call-center-btn:hover {
+            filter: brightness(1.1);
+        }
+
+        /* Responsive scaling for smaller screens */
+        @media (max-width: 480px) {
+            .floater-wrapper {
+                right: 5px;
+            }
+            .call-center-btn {
+                width: 50px;
+            }
+            .close-floater {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-section">
+            <img src="./images/24logo.png" alt="24 Logo">
+        </div>
+
+        <img src="./images/text1.png" alt="Domain Update Title" class="text1-img">
+        <div class="scroll-container">
+            <div class="scroll-links">
+                <a href="#">24.cc</a>
+                <a href="#">24.vip</a>
+            </div>
+        </div>
+
+        <img src="./images/text2.png" alt="Welcome Title" class="text2-img">
+
+        <div class="card-bg card-web">
+            <div class="card-content">
+                <a href="http://24h1.cc">24h1.cc</a>
+                <a href="http://24h2.cc">24h2.cc</a>
+                <a href="http://24h3.cc">24h3.cc</a>
+                <a href="http://24h4.cc">24h4.cc</a>
+                <a href="http://24h5.cc">24h5.cc</a>
+            </div>
+        </div>
+
+        <div class="card-bg card-nav">
+            <div class="card-content">
+                <a href="http://24qp0.com">24qp0.com</a>
+            </div>
+        </div>
+        <div class="spacer" style="height: 60px;"></div>
+    </div>
+
+    <div class="floater-wrapper" id="customerService">
+        <img src="./images/X.png" alt="Close" class="close-floater" onclick="closeFloater()">
+        
+        <a href="https://your-customer-service-link.com" target="_blank">
+            <img src="./images/call-center.png" alt="Online Service" class="call-center-btn">
+        </a>
+    </div>
+
+    <script>
+        function closeFloater() {
+            document.getElementById('customerService').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
